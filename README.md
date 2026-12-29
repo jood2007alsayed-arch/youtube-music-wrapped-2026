@@ -16,9 +16,9 @@ This project turns **5,412 personal YouTube listening records** (Jan 1 – Dec 3
 
 ## 📊 Results
 
-![Top songs and artists](images/top_songs_artists.png)
+![Top songs and artists](top_songs_artists.png)
 
-![Genre share and hourly activity](images/genre_and_hourly.png)
+![Genre share and hourly activity](genre_and_hourly.png)
 
 ## 🛠️ What's inside
 
